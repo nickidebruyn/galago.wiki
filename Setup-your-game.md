@@ -1,1 +1,0 @@
-# How do I setup my game to use Galago?
