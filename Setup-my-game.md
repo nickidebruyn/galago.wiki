@@ -8,3 +8,7 @@ The Galago.jar references classes inside the dyn4j and tween-engine, so please m
 
 Here is a screenshot of where in jMonkeyEngine you can do this:
 ![Classpath Libraries screenshot](https://github.com/nickidebruyn/galago/blob/master/Screenshots/screenshot1.jpg)
+
+When you are happy with the classpath libraries you need to change the Main class of your application depending on whether you want to create a 3D or 2D game.
+
+Please follow the next instructions of setting up my game.
