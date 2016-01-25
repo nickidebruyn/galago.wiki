@@ -5,6 +5,12 @@ In order to make use of the Galago framework you need to add 3 jars to your proj
 * [tween-engine.jar](https://github.com/nickidebruyn/galago/blob/master/Galago/libs/tween-engine-api.jar)
 
 The Galago.jar references classes inside the dyn4j and tween-engine, so please make sure to include them.
+So please do this as soon as you finished creating your basic game in jME.
+
+Here are some steps for creating a game in jME:
+![New Project](https://github.com/nickidebruyn/galago/blob/master/Screenshots/screenshot2.jpg)
+
+![Project Name](https://github.com/nickidebruyn/galago/blob/master/Screenshots/screenshot3.jpg)
 
 Here is a screenshot of where in jMonkeyEngine you can do this:
 ![Classpath Libraries screenshot](https://github.com/nickidebruyn/galago/blob/master/Screenshots/screenshot1.jpg)
