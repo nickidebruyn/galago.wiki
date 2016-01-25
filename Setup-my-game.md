@@ -12,7 +12,7 @@ Here are some steps for creating a game in jME:
 
 ![Project Name](https://github.com/nickidebruyn/galago/blob/master/Screenshots/screenshot3.jpg)
 
-Here is a screenshot of where in jMonkeyEngine you can do this:
+Here is a screenshot of where in jMonkeyEngine you can do this. Right click on your project and select Properties.
 ![Classpath Libraries screenshot](https://github.com/nickidebruyn/galago/blob/master/Screenshots/screenshot1.jpg)
 
 When you are happy with the classpath libraries you need to change the Main class of your application depending on whether you want to create a 3D or 2D game.
