@@ -8,7 +8,8 @@ Well this is very simple and easy to do. First you need to follow the instructio
 * Make sure the main() method calls the default constructor.
 
 Here is some sample code:
-`package mygame;
+
+> package mygame;
 
 import com.bruynhuis.galago.app.Base2DApplication;
 import com.bruynhuis.galago.resource.EffectManager;
@@ -95,4 +96,3 @@ public class Main extends Base2DApplication {
     }
 
 }
-`
