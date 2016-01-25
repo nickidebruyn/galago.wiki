@@ -9,7 +9,10 @@ Well this is very simple and easy to do. First you need to follow the instructio
 
 Here is some sample code:
 
-> package mygame;
+
+***
+`
+package mygame;
 
 import com.bruynhuis.galago.app.Base2DApplication;
 import com.bruynhuis.galago.resource.EffectManager;
@@ -96,3 +99,5 @@ public class Main extends Base2DApplication {
     }
 
 }
+
+`
