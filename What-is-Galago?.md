@@ -6,6 +6,6 @@ Hi there and thanks for checking out my game development framework.
 * It contains its own (UI) library with very simple and easy to use components for touch screen devices or keyboard and mouse PC's.
 * It also contains a sprite engine for creation of 2D game with a physics engine under it. (Dyn4j).
 * Galago also contains classes to quickly and easily create different type of games such as:
-** 2D game
-** 2D Physics game
+* * 2D game
+2D Physics game
 ** 2D Platformer game
