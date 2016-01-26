@@ -17,4 +17,7 @@ Here is a screenshot of where in jMonkeyEngine you can do this. Right click on y
 
 When you are happy with the classpath libraries you need to change the Main class of your application depending on whether you want to create a 3D or 2D game.
 
+jME Galago Tutorial : Project setup
+https://www.youtube.com/watch?v=D3WODW5pVZ4&feature=youtu.be
+
 Please follow the next instructions of setting up my game.
