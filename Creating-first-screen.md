@@ -1,4 +1,4 @@
-# How to setup my code so that I can make a 2D game?
+# How to create my first screen?
 Well this is very simple and easy to do. First you need to follow the instruction in [Where to start?](https://github.com/nickidebruyn/galago/wiki/Where-to-start%3F)
 
 * When you have completed that you may open the Main java class for this project.
@@ -7,4 +7,4 @@ Well this is very simple and easy to do. First you need to follow the instructio
 * Add a default constructor which will call the super class's constructor and give the values required.
 * Make sure the main() method calls the default constructor.
 
-**Here is some sample code:**
+
