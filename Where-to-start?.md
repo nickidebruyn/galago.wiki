@@ -19,6 +19,6 @@ When you are happy with the classpath libraries you need to change the Main clas
 
 jME Galago Tutorial : Project setup
 https://youtu.be/D3WODW5pVZ4
-
+[Video Tutorial: Project Setup](https://youtu.be/D3WODW5pVZ4)
 
 Please follow the next instructions of setting up my game.
